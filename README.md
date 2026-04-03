@@ -2,7 +2,7 @@
 <h3 align="center">🚀 DSA Enthusiast | Backend Developer | Problem Solver</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=500&lines=DSA+%7C+Backend+Development;Learning+System+Design;Building+Scalable+Projects;Consistent+Problem+Solver" />
+  <img src="https://readme-typing-svg.herokuapp.com? color=00F7FF&center=true&vCenter=true&width=500&lines=DSA+%7C+Backend+Development;Learning+System+Design;Building+Scalable+Projects;Consistent+Problem+Solver" />
 </p>
 
 ---
